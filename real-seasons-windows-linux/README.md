@@ -50,6 +50,18 @@ Season mods are **not included**. Realistic Seasons mods by Grimes: https://grim
 
 Double-click `build.bat`. It uses the compiler that is part of .NET Framework 4.x. Results go to `dist/`.
 
+## ☕ Support FairMods
+
+If you enjoy FairMods and appreciate my work, consider supporting the project by buying me a coffee!
+
+<p align="center">
+  <a href="https://buycoffee.to/fairmods">
+    <img src="https://img.shields.io/badge/☕_Buy_me_a_coffee-Support_FairMods-orange?style=for-the-badge" alt="Support FairMods on BuyCoffee" />
+  </a>
+</p>
+
+Every coffee helps support the development and maintenance of FairMods. Thank you for your support! ❤️
+
 ## Licence
 
 **Source-available, not open source.** See [LICENSE.md](LICENSE.md). Use at your own risk.
