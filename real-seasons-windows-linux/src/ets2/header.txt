@@ -1,0 +1,36 @@
+pl|Asystent Pór Roku|Modyfikacja Realistycznych Pór Roku
+en|Season Assistant|Realistic Seasons Mod
+de|Jahreszeiten-Assistent|Mod für realistische Jahreszeiten
+fr|Assistant des saisons|Mod de saisons réalistes
+es|Asistente de estaciones|Mod de estaciones realistas
+it|Assistente delle stagioni|Mod delle stagioni realistiche
+pt|Assistente de estações|Mod de estações realistas
+nl|Seizoenenassistent|Mod voor realistische seizoenen
+da|Årstidsassistent|Mod til realistiske årstider
+sv|Årstidsassistent|Mod för realistiska årstider
+nb|Årstidsassistent|Mod for realistiske årstider
+fi|Vuodenaika-avustaja|Realististen vuodenaikojen modi
+is|Árstíðaaðstoð|Mod fyrir raunverulegar árstíðir
+et|Aastaaegade abiline|Realistlike aastaaegade mod
+lv|Gadalaiku asistents|Reālistisku gadalaiku mods
+lt|Metų laikų asistentas|Tikroviškų metų laikų modas
+cs|Asistent ročních období|Mod realistických ročních období
+sk|Asistent ročných období|Mod realistických ročných období
+hu|Évszaksegéd|Valósághű évszakok mod
+ro|Asistent de anotimpuri|Mod de anotimpuri realiste
+bg|Асистент за сезоните|Мод за реалистични сезони
+el|Βοηθός εποχών|Mod ρεαλιστικών εποχών
+sl|Pomočnik za letne čase|Mod realističnih letnih časov
+hr|Asistent godišnjih doba|Mod realističnih godišnjih doba
+sr|Асистент годишњих доба|Мод реалистичних годишњих доба
+bs|Asistent godišnjih doba|Mod realističnih godišnjih doba
+mk|Асистент за годишни времиња|Мод за реалистични годишни времиња
+sq|Asistenti i stinëve|Modi i stinëve realiste
+uk|Асистент пір року|Мод реалістичних пір року
+be|Асістэнт пор года|Мод рэалістычных пор года
+ru|Ассистент времён года|Мод реалистичных времён года
+mt|Assistent tal-istaġuni|Mod tal-istaġuni realistiċi
+ga|Cúntóir na séasúr|Mod na séasúr réalaíoch
+tr|Mevsim Asistanı|Gerçekçi Mevsimler Modu
+zh|季节助手|真实季节模组
+ja|季節アシスタント|リアルな季節 MOD

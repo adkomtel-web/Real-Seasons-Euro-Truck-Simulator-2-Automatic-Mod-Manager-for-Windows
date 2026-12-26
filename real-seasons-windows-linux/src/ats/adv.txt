@@ -1,0 +1,36 @@
+pl|Ustawienia zaawansowane
+en|Advanced settings
+de|Erweiterte Einstellungen
+fr|Paramètres avancés
+es|Ajustes avanzados
+it|Impostazioni avanzate
+pt|Definições avançadas
+nl|Geavanceerde instellingen
+da|Avancerede indstillinger
+sv|Avancerade inställningar
+nb|Avanserte innstillinger
+fi|Lisäasetukset
+is|Ítarlegar stillingar
+et|Täpsemad seaded
+lv|Papildu iestatījumi
+lt|Išplėstiniai nustatymai
+cs|Pokročilá nastavení
+sk|Pokročilé nastavenia
+hu|Speciális beállítások
+ro|Setări avansate
+bg|Разширени настройки
+el|Ρυθμίσεις για προχωρημένους
+sl|Napredne nastavitve
+hr|Napredne postavke
+sr|Напредна подешавања
+bs|Napredne postavke
+mk|Напредни поставки
+sq|Cilësime të avancuara
+uk|Додаткові налаштування
+be|Дадатковыя налады
+ru|Дополнительные настройки
+mt|Settings avvanzati
+ga|Socruithe casta
+tr|Gelişmiş ayarlar
+zh|高级设置
+ja|詳細設定

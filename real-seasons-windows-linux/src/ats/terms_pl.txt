@@ -1,0 +1,25 @@
+WARUNKI KORZYSTANIA – Real Seasons – ATS
+© 2026 Adam Konarzycki (AD-KOMTEL). Wszelkie prawa zastrzeżone.
+
+1. Program jest bezpłatny. Jego kod źródłowy jest publicznie dostępny do wglądu. Możesz go pobrać i używać na własne, niekomercyjne potrzeby.
+
+2. Bez pisemnej zgody autora nie wolno:
+• modyfikować programu ani tworzyć na jego podstawie innych programów,
+• udostępniać programu lub jego części jako własnych,
+• publikować i rozpowszechniać programu na innych stronach i serwerach niż wskazane przez autora,
+• zmieniać linków do pobrania, informacji o autorze ani tych warunków,
+• sprzedawać programu ani pobierać opłat za dostęp do niego.
+
+3. Oficjalne źródło pobierania to repozytoria autora:
+https://github.com/adkomtel-web?tab=repositories
+Osobom trzecim udostępniaj link do tego miejsca, a nie kopię pliku.
+
+4. Program jest dostarczany „tak jak jest”, bez żadnej gwarancji. Używasz go na własną odpowiedzialność. W najszerszym zakresie dozwolonym przez prawo autor nie odpowiada za szkody ani problemy wynikające z używania programu, np. utratę zapisów gry lub profilu, błędy lub awarie gry, konflikty z modami albo utratę danych. Przed użyciem zrób kopię profilu i zapisów.
+
+5. Program kopiuje, zmienia i usuwa zarządzane przez siebie pliki w folderze modów i folderze „seasons”.
+
+6. Wyjątki: biblioteki innych autorów dołączone do programu oraz plik SaveFile.cs (licencja MPL 2.0) podlegają własnym licencjom, a te warunki nie ograniczają praw z nich wynikających. Mody innych autorów należą do ich twórców. American Truck Simulator jest produktem SCS Software; program nie jest z tą firmą związany.
+
+7. Te warunki nie ograniczają praw, których nie można wyłączyć na mocy przepisów, ani zasad serwisu GitHub.
+
+Jeśli nie akceptujesz warunków, nie używaj programu.

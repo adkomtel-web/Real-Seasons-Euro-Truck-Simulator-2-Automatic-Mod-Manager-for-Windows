@@ -1,0 +1,36 @@
+pl|Mroźna zima|Wiosna|Nowe lato|Wczesna jesień|Późna jesień
+en|Frosty Winter|Spring|New Summer|Early Autumn|Late Autumn
+de|Frostiger Winter|Frühling|Neuer Sommer|Frühherbst|Spätherbst
+fr|Hiver glacial|Printemps|Nouvel été|Début d’automne|Fin d’automne
+es|Invierno gélido|Primavera|Nuevo verano|Principios de otoño|Finales de otoño
+it|Inverno gelido|Primavera|Nuova estate|Inizio autunno|Tardo autunno
+pt|Inverno gelado|Primavera|Novo verão|Início do outono|Fim do outono
+nl|IJzige winter|Lente|Nieuwe zomer|Vroege herfst|Late herfst
+da|Frostklar vinter|Forår|Ny sommer|Tidligt efterår|Sent efterår
+sv|Bister vinter|Vår|Ny sommar|Tidig höst|Sen höst
+nb|Frostig vinter|Vår|Ny sommer|Tidlig høst|Sen høst
+fi|Pakkastalvi|Kevät|Uusi kesä|Alkusyksy|Loppusyksy
+is|Frostharður vetur|Vor|Nýtt sumar|Snemmhaust|Síðhaust
+et|Pakaseline talv|Kevad|Uus suvi|Varasügis|Hilissügis
+lv|Salta ziema|Pavasaris|Jauna vasara|Agrais rudens|Vēlais rudens
+lt|Šalta žiema|Pavasaris|Nauja vasara|Ankstyvas ruduo|Vėlyvas ruduo
+cs|Mrazivá zima|Jaro|Nové léto|Časný podzim|Pozdní podzim
+sk|Mrazivá zima|Jar|Nové leto|Skorá jeseň|Neskorá jeseň
+hu|Fagyos tél|Tavasz|Új nyár|Kora ősz|Késő ősz
+ro|Iarnă geroasă|Primăvară|Vară nouă|Început de toamnă|Sfârșit de toamnă
+bg|Мразовита зима|Пролет|Ново лято|Ранна есен|Късна есен
+el|Παγωμένος χειμώνας|Άνοιξη|Νέο καλοκαίρι|Αρχές φθινοπώρου|Τέλη φθινοπώρου
+sl|Mrzla zima|Pomlad|Novo poletje|Zgodnja jesen|Pozna jesen
+hr|Ledena zima|Proljeće|Novo ljeto|Rana jesen|Kasna jesen
+sr|Ледена зима|Пролеће|Ново лето|Рана јесен|Касна јесен
+bs|Ledena zima|Proljeće|Novo ljeto|Rana jesen|Kasna jesen
+mk|Студена зима|Пролет|Ново лето|Рана есен|Доцна есен
+sq|Dimër i akullt|Pranverë|Verë e re|Fillimi i vjeshtës|Fundi i vjeshtës
+uk|Морозна зима|Весна|Нове літо|Рання осінь|Пізня осінь
+be|Марозная зіма|Вясна|Новае лета|Ранняя восень|Позняя восень
+ru|Морозная зима|Весна|Новое лето|Ранняя осень|Поздняя осень
+mt|Xitwa kiesħa|Rebbiegħa|Sajf ġdid|Bidu tal-ħarifa|Aħħar tal-ħarifa
+ga|Geimhreadh sioctha|Earrach|Samhradh nua|Tús an fhómhair|Deireadh an fhómhair
+tr|Buzlu kış|İlkbahar|Yeni yaz|Erken sonbahar|Geç sonbahar
+zh|严寒冬季|春季|全新夏季|初秋|深秋
+ja|厳寒の冬|春|新しい夏|初秋|晩秋
