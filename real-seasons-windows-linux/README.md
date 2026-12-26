@@ -7,7 +7,7 @@ You add your own season mods; the program loads the right one before the game st
 
 ## Download
 
-Get the files from the author page:https://fairmods.blogspot.com
+Download only from the author's official website: https://fairmods.blogspot.com
 
 | Game | File |
 |---|---|
