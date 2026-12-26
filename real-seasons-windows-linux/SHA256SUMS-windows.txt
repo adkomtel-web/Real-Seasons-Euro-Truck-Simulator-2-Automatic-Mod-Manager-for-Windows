@@ -1,2 +1,0 @@
-c5dcecaff2910f8db8a634dd6d05fdcbb8271f71d930299b55d5786715ba8518  RealSeasons-ETS2-Windows.zip
-06a9fe6e260ee04cde0927edc1ea8b7a847f064315f238f94224338edef12267  RealSeasons-ATS-Windows.zip
