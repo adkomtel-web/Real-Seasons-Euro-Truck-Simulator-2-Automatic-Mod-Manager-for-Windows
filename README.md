@@ -64,7 +64,8 @@ Every coffee helps support the development and maintenance of FairMods. Thank yo
 
 ## Licence
 
-**Source-available, not open source.** See [LICENSE.md][https://github.com/adkomtel-web/Real-Seasons-Euro-Truck-Simulator-2-Automatic-Mod-Manager-for-Windows/blob/main/real-seasons-windows-linux/LICENSE.md]. Use at your own risk.
+**Source-available, not open source.** See [LICENSE.md](https://github.com/adkomtel-web/Real-Seasons-Euro-Truck-Simulator-2-Automatic-Mod-Manager-for-Windows/blob/main/real-seasons-windows-linux/LICENSE.md). Use at your own risk.
+
 Author: Adam Konarzycki (AD-KOMTEL) · https://fairmods.blogspot.com
 
 Not affiliated with SCS Software.
